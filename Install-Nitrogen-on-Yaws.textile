@@ -31,34 +31,19 @@ h3. 4. Set up wf_global
 * Edit wf_global.erl, replace the signkey with a unique signkey that only you know. Nitrogen uses this value to uniquely sign data that it sends to the browser.
 * Compile wf_global.erl
 
-
-h3. 6. Test
-
-Start the Erlang shell with the following directories added to the code path:
-* NITROGEN_ROOT/include
-* NITROGEN_ROOT/ebin
-* YAWS_ROOT/include
-* YAWS_ROOT/ebin
-
-Type wf_yaws:start("/path/to/docroot"), then navigate to http://localhost:8000/web/test to test your installation.
-
-Congratulations, you have now successfully run your first Nitrogen application.
-
-Need help with the Erlang code path? See "Erlang documentation":http://www.erlang.org/doc/man/erl.html 
-
-
 h3. 7. Add the Nitrogen Appmod.
 
-You most likely don't want to run Nitrogen by typing wf_yaws:start(...). 
-Nitrogen can integrate directly into your existing application through an appmod.
 Add an appmod that catches all requests to "web" and directs them to the wf_yaws module.
 
 <code>appmods = [{"web", wf_yaws}]</code>
 
 Need help with Yaws appmods? See the "Yaws documentation":http://yaws.hyber.org/appmods.yaws
 
+h3. 8. Add call to <code>wf:init()</code>
 
-h3. 7. Test
+Somewhere in the code that starts your application, add a call to <code>wf:init()</code>. This should only be run once.
 
-Start up your application and navigate to http://localhost:8000/web/test
+h3. 9. Test
+
+Start up your application and navigate to http://localhost:8000/web
 Congratulations, you are now running Nitrogen.
