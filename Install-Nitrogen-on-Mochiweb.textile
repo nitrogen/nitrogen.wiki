@@ -37,7 +37,7 @@ The goal is to have these files served under http://localhost:8000/nitrogen
 
 h3. 5. Set up wf_global
 
-* Copy NITROGEN_ROOT/QuickstartInets/src/wf_global.erl  to the nitrogen_demo/src directory.
+* Copy NITROGEN_ROOT/Quickstart/src/wf_global.erl  to the nitrogen_demo/src directory.
 * Edit wf_global.erl, replace the signkey with a unique signkey that only you know. Nitrogen uses this value to uniquely sign data that it sends to the browser.
 * Compile wf_global.erl
 
