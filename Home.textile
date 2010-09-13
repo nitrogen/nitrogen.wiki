@@ -9,6 +9,9 @@ h3. Getting Started
 * [[Install Nitrogen on Mochiweb|Install Nitrogen on Mochiweb]]
 * [[Advanced Nitrogen Setup]]
 
+h3. Get Involved
+* "Join the Nitrogen Google Group":http://groups.google.com/group/nitrogenweb
+
 h3. Learn More
 
 * "Watch the Flickr on Nitrogen Screencast":http://nitrogen-erlang.tumblr.com/post/54797864/flickr-on-nitrogen
