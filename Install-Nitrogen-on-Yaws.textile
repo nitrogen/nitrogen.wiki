@@ -7,48 +7,59 @@ h2. Getting Started
 
 h3. 1. Download and build Yaws. 
 
-* Download Yaws: http://yaws.hyber.org/download/
-* Change to YAWS_SRC and run 'configure', then 'make'.
-* Get a simple Yaws application working. http://yaws.hyber.org/configuration.yaws
+* "Download Yaws":http://yaws.hyber.org/download/ to a directory called YAWS_ROOT.
+* Under YAWS_ROOT run 'configure', then 'make'.
 
 
 h3. 2. Download Nitrogen and build Nitrogen
 
-* [[http://github.com/rklophaus/nitrogen/tree/master|Download]] Nitrogen.
-* Install it in a directory we'll call NITROGEN_SRC.
-* Change to NITROGEN_SRC and type 'make' to build.
+* "Download Nitrogen":http://github.com/rklophaus/nitrogen/tree/master to a directory called NITROGEN_ROOT
+* Under NITROGEN_ROOT run 'make'.
 
 
-h3. 3. Add NITROGEN_SRC/include and NITROGEN_SRC/ebin to your code path.
+h3. 3. Copy the Nitrogen Web Files
 
-See http://www.erlang.org/doc/man/erl.html 
+Nitrogen needs the files under NITROGEN_ROOT/www to run. Copy these files to a nitrogen directory under your Yaws docroot:
 
-
-h3. 4. Copy Nitrogen Support Files
-
-Nitrogen needs the files under NITROGEN_SRC/www to run. Copy these files to a nitrogen directory under your Yaws docroot:
-mkdir DOCROOT/nitrogen; cp NITROGEN_SRC/www/* DOCROOT/nitrogen 
-or
-ln -s NITROGEN_SRC/www DOCROOT/nitrogen
+code. mkdir DOCROOT/nitrogen
+code. cp NITROGEN_ROOT/www/* DOCROOT/nitrogen 
+- or -
+code. ln -s NITROGEN_ROOT/www DOCROOT/nitrogen
 
 The goal is to have these files served under http://localhost:8000/nitrogen
 
 
-h3. 5. Set up wf_global
+h3. 4. Set up wf_global
 
-Copy NITROGEN_SRC/priv/wf_global.erl to your application, and replace the signkey with a unique signkey that only you know. Nitrogen uses this value to uniquely sign data that it sends to the browser.
+* Copy NITROGEN_ROOT/priv/wf_global.erl to your application's src directory.
+* Edit wf_global.erl, replace the signkey with a unique signkey that only you know. Nitrogen uses this value to uniquely sign data that it sends to the browser.
+* Compile wf_global.erl
 
 
 h3. 6. Test
 
+Start the Erlang shell with the following files added to the code path:
+* NITROGEN_ROOT/include
+* NITROGEN_ROOT/ebin
+* YAWS_ROOT/include
+* YAWS_ROOT/ebin
+
 Type wf_yaws:start("/path/to/docroot"), then navigate to http://localhost:8000/web/test to test your installation.
+
+Congratulations, you have now successfully run your first Nitrogen application.
+
+Need help with the Erlang code path? See "Erlang documentation":http://www.erlang.org/doc/man/erl.html 
 
 
 h3. 7. Add the Nitrogen Appmod.
 
-Integrate Nitrogen with your application by adding an appmod for wf_yaws to handle all requests to "web".
+You most likely don't want to run Nitrogen by typing wf_yaws:start(...). 
+Nitrogen can integrate directly into your existing application through an appmod.
+Add an appmod that catches all requests to "web" and directs them to the wf_yaws module.
+
 appmods = [{"web", wf_yaws}],
-http://yaws.hyber.org/appmods.yaws
+
+Need help with Yaws appmods? See the "Yaws documentation":http://yaws.hyber.org/appmods.yaws
 
 
 h3. 7. Test
