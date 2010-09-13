@@ -5,6 +5,7 @@ It can run on top of Yaws, Mochiweb, or Inets.
 h3. Getting Started
 
 * [[Nitrogen Quickstart|Nitrogen Quickstart]]
+* [[Install Nitrogen with Inets]]
 * [[Install Nitrogen on Yaws|Install Nitrogen on Yaws]]
 * [[Install Nitrogen on Mochiweb|Install Nitrogen on Mochiweb]]
 
