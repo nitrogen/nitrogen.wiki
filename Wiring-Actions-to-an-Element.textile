@@ -1,0 +1,64 @@
+An "action" is a catch-all term in Erlang for anything that can be added to the <code>actions</code> property of an element. Actions determine how a Nitrogen element will behave on the page. You can wire actions to any Nitrogen element, and just like Elements, some Actions can be nested.
+
+Most actions, when rendered by Nitrogen, simply cause some Javascript to be attached to an element. The Javascript may be run immediately after the page is loaded, altering the element in some way, or it may listen for a specific event such as <code>onclick</code> or <code>onmouseover</code> before running.
+
+h3. How to Wire an Action
+
+Actions are wired in two ways, either inline, or by calling the <code>wf:wire</code> function. This is mostly for aesthetic purposes, though if you use <code>wf:wire</code> then you will need to give your element a name. Behind the scenes, both approaches have the same effect. 
+
+h4. Inline Actions
+
+Actions can be added to an element by setting the <code>actions</code> property of the element.
+
+The code samples below will produce an Headline 1 block of HTML with Scriptaculous's Effect.Highlight applied.
+
+For example:
+
+<code>#h1 { text="A Heading", actions=#effect_highlight{} }</code>
+
+You can add multiple actions by putting them in a list.
+
+<pre><code>
+#h1 { text="A Heading", actions=[
+	#effect_highlight{},
+	#effect_appear{}
+]}
+</code></pre>
+
+h4. Wiring Actions with wf:wire(...)
+
+<pre><code>
+#h1 { id=headline, text="A Heading" }
+...
+wf:wire(headline, #effect_highlight{})
+</code></pre>
+
+Again, you can add multiple actions by putting them in a list.
+
+<pre><code>
+#h1 { id=headline, text="A Heading" }
+...
+wf:wire(headline, [
+	#effect_highlight{},
+	#effect_appear{}
+])
+</code></pre>
+
+
+h3. Dropping Down to Javascript
+
+Nitrogen allows you to wire plain-old Javascript to an element, and gives you a handy way to reference elements in the process.
+
+You can use <code>obj(me)</code> to get current element, <code>obj(me.child1.child2)</code> to get child elements of the current element, or <code>obj('element1.element2')</code> to get a reference to some other element on the page.
+
+Example to show an alert box with the id of the current element:
+
+<code>#h1 { id=headline, text="A Heading", actions="alert(obj(me).id)"}</code>
+
+- or -
+
+<pre><code>
+#h1 { id=headline, text="A Heading" }
+...
+wf:wire(headline, "alert(obj(me).id)")
+</code></pre>
