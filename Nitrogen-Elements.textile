@@ -4,7 +4,7 @@ Elements are the the building blocks of a Nitrogen page.
 
 Elements are nothing fancy, each element is just an Erlang record with a backing module that tells the rendering engine how to render the record. "Learn more":http://www.erlang.org/doc/reference_manual/data_types.html#2.12 about records from the Erlang documentation.
 
-Many Nitrogen elements have a direct HTML counterpart. For example, the <code>#span</code> Nitrogen element translates directly to a <code>&lt;span></code> in HTML.
+Many Nitrogen elements have a direct HTML counterpart. For example, the <code>#span</code> Nitrogen element translates directly to a <code><span></code> in HTML.
 
 
 h3. The Standard Properties of a Nitrogen Element
