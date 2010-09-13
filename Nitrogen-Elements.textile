@@ -63,7 +63,7 @@ It is very easy to create your own custom element.
 
 First, define a record as follows:
 
-<code>-record(myelement, {?ELEMENT_BASE, attr1, attr2}).</code>
+<code>-record(myelement, {?ELEMENT_BASE(element_myelement), attr1, attr2}).</code>
 
 Second, create a backing module called element_myelement. Your module should expose a <code>render(ControlID, Record)</code> function that returns HTML.
 
