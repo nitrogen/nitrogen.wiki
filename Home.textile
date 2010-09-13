@@ -11,6 +11,7 @@ h3. Getting Started
 
 h3. Learn More
 
+* "Watch the Video (links to nitrogen-erlang.tumblr.com)":http://nitrogen-erlang.tumblr.com/
 * [[Glossary of Terms|Glossary of Terms]]
 * [[Anatomy of a Nitrogen Page|Anatomy of a Nitrogen Page]]
 * [[Nitrogen Elements|Nitrogen Elements]]
