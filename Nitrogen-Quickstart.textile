@@ -1,4 +1,6 @@
-Want to quickly test out Nitrogen? Download the Nitrogen code, then:
+Want to test out Nitrogen with minimal configuration? You can run Nitrogen on top of Inets. Note that this is only recommended for development, not for a production system, as it has not been thoroughly tested.
+
+Download the Nitrogen code, then:
 
 <pre><code>
 cd Nitrogen/QuickstartInets
