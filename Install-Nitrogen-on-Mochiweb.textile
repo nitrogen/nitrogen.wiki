@@ -56,8 +56,11 @@ h3. 7. Update your main Mochiweb loop.
 * In loop/2, there are two <code>case Path of</code> statements. 
 * Add a clause to each one saying: <code>"web/" ++ _ -> wf_mochiweb:loop(Req);</code>
 
+h3. 8. Make nitrogen_demo
 
-h3. 8. Start your Application
+<code>cd nitrogen_demo; make</code>
+
+h3. 9. Start your Application
 
 Run start-dev.sh, and navigate to http://localhost:8000/web/test
 Congratulations, you have now successfully run your first Nitrogen application.
