@@ -1,9 +1,4 @@
-h2. Overview
-
-This document describes how to install Nitrogen on top of Yaws. 
 Nitrogen hooks into Yaws through an appmod.
-
-h2. Getting Started
 
 h3. 1. Download and build Yaws. 
 
