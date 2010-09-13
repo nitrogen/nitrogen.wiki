@@ -1,7 +1,7 @@
 A Nitrogen page in just an Erlang module that follows a certain naming convention and exposes certain functions.
 
 
-h4. Naming Conventions
+h3. Naming Conventions
 
 Nitrogen is usually configured so that calls under the <code>/web/</code> url path are handled by Nitrogen. Therefore, Nitrogen pages usually begin with the prefix "web_". If Nitrogen were exposed under a different path, then the prefix should correspond to that path.
 
@@ -12,18 +12,18 @@ This naming convention assures that only your Nitrogen page modules can be calle
 Any slashes in the URL path are replaced by underscores in the module, so http://localhost/web/user/list would call the web_user_list module, in the file web_user_list.erl.
 
 
-h4. Functions to Expose
+h3. Functions to Expose
 
 A Nitrogen page includes two standard functions, <code>main/0</code> and <code>event/1</code>. 
 
 
-h5. The Main Function
+h4. The Main Function
 
 The <code>main/0</code> function is called when the page is first requested. Generally, in this function you will build a tree of Nitrogen elements and then call <code>wf:render/1</code> to turn the elements into HTML.
 
 The <code>main/0</code> function should return the output of <code>wf:render/1</code>, plain html, or whatever content you intend to send to the browser.
 
 
-h5. The Event Function
+h4. The Event Function
 
 The <code>event/1</code> function is called when a page posts back an event. Generally, in this function you examine the parameters of the event, run some server side logic, and then update an element on the page via Ajax by using <code>wf:update</code>, <code>wf:insert_top</code>, or <code>wf:insert_bottom</code>.
