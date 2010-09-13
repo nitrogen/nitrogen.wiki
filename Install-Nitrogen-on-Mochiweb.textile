@@ -1,0 +1,54 @@
+h3. 1. Download and build Mochiweb.
+
+* "Download Mochiweb":http://code.google.com/p/mochiweb/source/checkout to a directory called MOCHIWEB_ROOT.
+* Under MOCHIWEB_ROOT run 'make'.
+
+
+h3. 2. Download Nitrogen and build Nitrogen
+
+* "Download Nitrogen":http://github.com/rklophaus/nitrogen/tree/master to a directory called NITROGEN_ROOT
+* Under NITROGEN_ROOT run 'make'.
+
+
+h3. 3. Make a new Mochiweb Application.
+* Under MOCHIWEB_ROOT, run: <code>./scripts/new_mochiweb.sh nitrogen_demo ..</code>
+
+h3. 4. Copy the Nitrogen Web Files
+
+Nitrogen needs the files under NITROGEN_ROOT/www to run. Copy these files to a nitrogen directory under .../nitrogen_demo/priv/www
+
+<code>mkdir ../nitrogen_demo/priv/www/nitrogen; cp NITROGEN_ROOT/www/* ../nitrogen_demo/priv/www/nitrogen</code>
+
+- or -
+
+<code>ln -s NITROGEN_ROOT/www ../nitrogen_dem/priv/www/nitrogen</code>
+
+The goal is to have these files served under http://localhost:8000/nitrogen
+
+
+h3. 5. Set up wf_global
+
+* Copy NITROGEN_ROOT/priv/wf_global.erl to the nitrogen_demo/src directory.
+* Edit wf_global.erl, replace the signkey with a unique signkey that only you know. Nitrogen uses this value to uniquely sign data that it sends to the browser.
+* Compile wf_global.erl
+
+
+h3. 6. Modify the Erlang Code Path
+
+Edit ../nitrogen_demo/start.sh and start-dev.sh to include the  following paths:
+
+* NITROGEN_ROOT/include
+* NITROGEN_ROOT/ebin
+
+
+h3. 7. Update your main Mochiweb loop.
+
+* Edit ../nitrogen_demo/src/nitrogen_demo_web.erl.
+* In loop/2, there are two <code>case Path of</code> statements. 
+* Add a clause to each one saying: <code>"web/" ++ _ -> wf_mochiweb:loop(Req);</code>
+
+
+h3. 8. Start your Application
+
+Run start-dev.sh, and navigate to http://localhost:8000/web/test
+Congratulations, you have now successfully run your first Nitrogen application.
