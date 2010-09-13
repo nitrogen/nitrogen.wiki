@@ -35,6 +35,28 @@ Body = #body { body=[
 </code></pre>
 
 
+h3. Dropping Down to HTML
+
+Nitrogen allows you to drop down directly to HTML for more control over your page. You can use plain HTML anywhere you would otherwise have an element.
+
+For example:
+
+<pre><code>
+Body = #body { body=[
+	#panel { body=[
+		#label { text="This is a label." },
+		"This is some <b>plain</b> HTML.",
+		#label { text="This is another label." },
+		"
+		This is some more HTML. Erlang allows for multiline strings
+		as long as you escape your double-quotes like this (\").
+		"
+	]}
+]}
+</code></pre>
+
+
+
 h3. Creating Custom Elements
 
 It is very easy to create your own custom element. 
