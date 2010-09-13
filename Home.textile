@@ -1,4 +1,5 @@
 Nitrogen is an event-driven, Ajax enabled web framework for Erlang.
+It can run on top of Yaws, Mochiweb, or Inets.
 
 h3. Getting Started
 
