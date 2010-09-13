@@ -41,7 +41,7 @@ Need help with Yaws appmods? See the "Yaws documentation":http://yaws.hyber.org/
 
 h3. 8. Add call to <code>wf:init()</code>
 
-Somewhere in the code that starts your application, add a call to <code>wf:init()</code>. This should only be run once.
+Somewhere in the code that starts your application, add a call to <code>wf:init()</code>. This should only be run once when your application starts.
 
 h3. 9. Test
 
