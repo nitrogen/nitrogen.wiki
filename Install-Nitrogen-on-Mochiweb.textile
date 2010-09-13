@@ -42,13 +42,13 @@ h3. 5. Set up wf_global
 * Compile wf_global.erl
 
 
-h3. 6. Modify the Erlang Code Path
+h3. 6. Add nitrogen to the deps folder
 
-Edit ../nitrogen_demo/start.sh and start-dev.sh to include the  following paths:
+<code>ln -s NITROGEN_ROOT ./deps/nitrogen</code>
 
-* NITROGEN_ROOT/include
-* NITROGEN_ROOT/ebin
+- or on windows -
 
+<code>junction ../nitrogen_demo/deps/nitrogen NITROGEN_ROOT</code>
 
 h3. 7. Update your main Mochiweb loop.
 
