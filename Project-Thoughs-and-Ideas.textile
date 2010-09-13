@@ -1,7 +1,7 @@
 *Insert here some thoughts and ideas for kicking around.* 
 Include your name for comments and new ideas.
 
-h2. Routing and Pages
+---
 
 h3. Parameterized Pages and Tokenized Routes (JonGretar)
 
@@ -11,11 +11,14 @@ that would then load the page as such:
 <code>Page = web_module:new(Command, ID),   Page:body().</code>
 allowing the Command and ID variables to be available in all the modules. Any thoughts?
 
+h3. Switch markup to HTML5
 
-h2. Configuration
+As all browsers can support HTML5 tags (IE with a small simple JS hack) we should seriously consider moving all of the Nitrogen elements to the HTML5 standard.
 
 h3. Standardized Environment Config (JonGretar)
 
 It's easy for your own code to include an environment variable in the app file that dictates if you are running in development or production mode. It would though be smart to have some standardized way of doing this that would be used by nitrogen core, 3rd party modules or your own code.
+
+
 
 h2. Misc
