@@ -17,7 +17,7 @@ Each Nitrogen element has a number of basic properties. All of the properties ar
 * *class* - Set the CSS class of the element.
 * *style* - Add CSS styling directly to the element.
 
-Most elements extend this list with properties of their own. For example, the #panel element, which creates an HTML div, includes a body property. The #checkbox element, which creates an HTML checkbox, includes a text element to set the text of the checkbox.
+Most elements extend this list with properties of their own. For example, the <code>#panel</code> element, which creates an HTML div, includes a body property. The <code>#checkbox</code> element, which creates an HTML checkbox, includes a text element to set the text of the checkbox.
 
 
 h3. A Tree of Elements
