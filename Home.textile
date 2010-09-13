@@ -2,8 +2,8 @@ Nitrogen is an event-driven, Ajax enabled web framework for Erlang.
 
 h3. Getting Started
 
-* [[Installing Nitrogen on Yaws|Install Nitrogen on Yaws]]
-* [[Installing Nitrogen on Mochiweb|InstallOnMochiweb]]
+* [[Install Nitrogen on Yaws|Install Nitrogen on Yaws]]
+* [[Install Nitrogen on Mochiweb|Install Nitrogen on Mochiweb]]
 
 h3. Learn More
 
