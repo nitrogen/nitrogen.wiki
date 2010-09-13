@@ -39,7 +39,7 @@ h3. 4. Set up wf_global
 
 h3. 6. Test
 
-Start the Erlang shell with the following files added to the code path:
+Start the Erlang shell with the following directories added to the code path:
 * NITROGEN_ROOT/include
 * NITROGEN_ROOT/ebin
 * YAWS_ROOT/include
