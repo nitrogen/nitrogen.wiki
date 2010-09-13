@@ -49,16 +49,16 @@ h3. Dropping Down to Javascript
 
 Nitrogen allows you to wire plain-old Javascript to an element, and gives you a handy way to reference elements in the process.
 
-You can use <code>obj(me)</code> to get current element, <code>obj(me.child1.child2)</code> to get child elements of the current element, or <code>obj('element1.element2')</code> to get a reference to some other element on the page.
+You can use <code>obj('me')</code> to get current element, <code>obj('me.child1.child2')</code> to get child elements of the current element, or <code>obj('element1.element2')</code> to get a reference to some other element on the page.
 
 Example to show an alert box with the id of the current element:
 
-<code>#h1 { id=headline, text="A Heading", actions="alert(obj(me).id)"}</code>
+<code>#h1 { id=headline, text="A Heading", actions="alert(obj('me').id)"}</code>
 
 - or -
 
 <pre><code>
 #h1 { id=headline, text="A Heading" }
 ...
-wf:wire(headline, "alert(obj(me).id)")
+wf:wire(headline, "alert(obj('me').id)")
 </code></pre>
