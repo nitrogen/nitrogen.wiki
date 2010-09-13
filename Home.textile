@@ -1,4 +1,4 @@
-Nitrogen is an event-driven, Ajax enabled web framework for Erlang.
+"Nitrogen":http://nitrogenproject.com/ is an event-driven, Ajax enabled web framework for Erlang.
 
 It can run on top of Yaws, Mochiweb, or Inets.
 
@@ -15,6 +15,7 @@ h3. Get Involved
 
 h3. Learn More
 
+* "The Official Site":http://nitrogenproject.com/
 * "Watch screencasts of Nitrogen in action!":http://nitrogenproject.com/web/learn/screencasts
 * [[Glossary of Terms|Glossary of Terms]]
 * [[Anatomy of a Nitrogen Page|Anatomy of a Nitrogen Page]]
