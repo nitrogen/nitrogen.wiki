@@ -4,11 +4,19 @@ Nitrogen events are most commonly used to execute a "postback". A postback calls
 
 For example, the following code issues a postback when the text is clicked:
 
-<code>#span { text="Posts back when clicked.", actions=#event { type=click, postback=got_click }}</code>
+<code>
+#span { text="Posts back when clicked.", 
+  actions=#event { type=click, postback=got_click }
+}
+</code>
 
 Nitrogen events can also be used to conditionally run Javascript on the browser. For example, the following code shows a Javascript alert when the text is clicked:
 
-<code>#span { text="Posts back when clicked.", actions=#event { type=click, actions=#alert { text="Click!" }}}</code>
+<code>
+#span { text="Posts back when clicked.", 
+  actions=#event { type=click, actions=#alert { text="Click!" }}
+}
+</code>
 
 You can use both style of events at the same time. For instance, you may want to have a postback event that saves a user's work while at the same time displaying a Javascript alert indicating that the work is being saved.
 
@@ -34,12 +42,16 @@ Use pattern matching in your <code>event/1</code> function to catch the incoming
 
 For example:
 
-<code>#span { id=mySpan, text="Click here.", actions=#event { type=click, postback={got_click, mySpan, [1, two, "three"]} }}</code>
+<code>
+#span { id=mySpan, text="Click here.", 
+  actions=#event { type=click, postback={got_click, mySpan, [1, two, "three"]} 
+}}
+</code>
 
 
 h3. Some Shortcuts
 
-90% of the time, when you add a postback event to a <code>#textbox</code> or <code>#link</code>, you will simply want to element to post back when clicked. Because this is such a standard operation, these elements support a shortcut. 
+90% of the time, when you add a postback event to a <code>#textbox</code> or <code>#link</code>, you will simply want the element to post back when clicked. Because this is such a standard operation, these elements support a shortcut. 
 
 Simply set the <code>postback</code> property of the textbox or link. When the textbox or link is clicked, it will automatically issue a postback using the value of the <code>postback</code> attribute as the postback tag.
 
