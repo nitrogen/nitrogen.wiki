@@ -8,8 +8,7 @@ h1. Installation Steps
 
 3. Create a symlink to the nitrogen script to a bin directory in your path:
 
-   sudo ln -s $ERL_LIBS/nitrogen-master/support/nitrogen \
-    /usr/local/bin/nitrogen
+   sudo ln -s $ERL_LIBS/nitrogen-master/apps/nitrogen/support/nitrogen /usr/local/bin/nitrogen
 
 4. Start a new project in a folder of your choosing with the command:
 
