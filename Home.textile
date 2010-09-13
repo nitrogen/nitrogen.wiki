@@ -24,3 +24,4 @@ h3. Learn More
 * [[Wiring and Handling Events|Wiring and Handling Events]]
 * [[Validating a Form|Validating a Form]]
 * [[Users and Roles|UsersAndRoles]]
+* [[Delagate To Catch Submodule Events]]
