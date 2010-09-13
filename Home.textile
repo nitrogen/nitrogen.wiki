@@ -1,6 +1,7 @@
 Nitrogen is an event-driven, Ajax enabled web framework for Erlang.
 
 h3. Documentation
+
 * [[Installing Nitrogen|Installation]]
 * [[Basic Page Structure|PageStructure]]
 * [[Creating Elements|Elements]]
@@ -11,15 +12,16 @@ h3. Documentation
 * [[GET and POST Arguments|GetAndPostArguments]]
 * [[Users and Roles|UsersAndRoles]]
 
-h3. Reference
-h4. Elements
+h2. Reference
+
+h3. Elements
 * *HTML* - [[br|element_br]], [[h1|element_h1]], [[h2|element_h2]], [[h3|element_h3]], [[h4|element_h4]], [[hr|element_hr]], [[image|element_image]], [[label|element_label]], [[link|element_link]], [[literal|element_literal]], [[p|element_p]], [[span|element_span]], [[value|element_value]]
 * *Tables* - [[table|element_table]], [[tablerow|element_tablerow]], [[tablecell|element_tablecell]], [[tableheader|element_tableheader]], [[singlerow|element_singlerow]]
 * *Forms* - [[button|element_button]], [[checkbox|element_checkbox]], [[dropdown|element_dropdown]], [[hidden|element_hidden]], [[password|element_password]], [[textarea|element_textarea]], [[textbox|element_textbox]], [[inplace_textbox|element_inplace_textbox]], [[wizard|element_wizard]]
 * *Layout* - [[body|element_body]], [[lightbox|element_lightbox]], [[panel|element_panel]], [[rounded_panel|element_rounded_panel]], [[template|element_template]]
 * *Other* - [[file|element_file]], [[flash|element_flash]], [[google_chart|element_google_chart]]
 
-h4. Actions
+h3. Actions
 * [[buttonize|action_buttonize]]
 * [[confirm|action_confirm]]
 * [[disable_selection|action_disable_selection]]
@@ -28,7 +30,7 @@ h4. Actions
 * [[script|action_script]]
 * [[validate|action_validate]]
 
-h4. Validation
+h3. Validation
 * [[is_required|validate_is_required]]
 * [[is_email|validate_is_email]]
 * [[is_integer|validate_is_integer]]
