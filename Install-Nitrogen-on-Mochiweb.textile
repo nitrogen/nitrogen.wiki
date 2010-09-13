@@ -24,7 +24,13 @@ Nitrogen needs the files under NITROGEN_ROOT/www to run. Copy these files to a n
 
 - or -
 
-<code>ln -s NITROGEN_ROOT/www ../nitrogen_dem/priv/www/nitrogen</code>
+<code>ln -s NITROGEN_ROOT/www ../nitrogen_demo/priv/www/nitrogen</code>
+
+- or on windows -
+
+download and install the junction.exe command into your windows/system32 directory from http://technet.microsoft.com/en-us/sysinternals/bb896768.aspx
+
+<code>junction ../nitrogen_demo/priv/www/nitrogen NITROGEN_ROOT/www</code>
 
 The goal is to have these files served under http://localhost:8000/nitrogen
 
