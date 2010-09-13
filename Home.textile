@@ -10,6 +10,7 @@ h3. Getting Started
 * [[Advanced Nitrogen Setup]]
 
 h3. Get Involved
+
 * "Join the Nitrogen Google Group":http://groups.google.com/group/nitrogenweb
 
 h3. Learn More
