@@ -44,7 +44,7 @@ h3. 5. Set up wf_global
 
 h3. 6. Add nitrogen to the deps folder
 
-<code>ln -s NITROGEN_ROOT ./deps/nitrogen</code>
+<code>ln -s NITROGEN_ROOT ../nitrogen_demo/deps/nitrogen</code>
 
 - or on windows -
 
