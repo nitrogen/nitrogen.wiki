@@ -1,4 +1,4 @@
-if you use a template which call a module (i will refer this as submodule), rather than the page itself 
+if you use a template which calls a module (i will refer this as submodule), rather than the page itself 
 (see example below) and you try to use events on the submodule, the 
 events will go to the page:event function. if you want to handle the 
 events in the submodule you should delegate the event to the module. 
