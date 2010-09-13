@@ -10,7 +10,7 @@ Nitrogen events can also be used to conditionally run Javascript on the browser.
 
 <code>#span { text="Posts back when clicked.", actions=#event { type=click, actions=#alert { text="Click!" }}}</code>
 
-You can use both style of events at the same time. For instance, you may want to have a postback event that saves a user's work while at the same time displaying a Javascript alert indicating that the work has been automatically saved.
+You can use both style of events at the same time. For instance, you may want to have a postback event that saves a user's work while at the same time displaying a Javascript alert indicating that the work is being saved.
 
 
 h2. Postback Events
