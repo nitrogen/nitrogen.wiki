@@ -1,5 +1,4 @@
-Installation Steps
-==================
+h1. Installation Steps
 
 1. Copy or check-out Nitrogen into a subfolder called nitrogen-master of 
    $ERL_LIBS. So if $ERL_LIBS is /opt/erlang-libs/ then copy to 
@@ -19,8 +18,7 @@ Installation Steps
 5. Visit http://nitrogenproject.com/ for documentation and help.
 
 
-Note On $ERL_LIBS
-=================
+h1. Note On $ERL_LIBS
 
 If you do not have the $ERL_LIBS environment variable add the following line 
 to ~/.profile or ~/.bash_profile depending on your computer setup:
@@ -39,8 +37,7 @@ Copying the compiled nitrogen lib into "/usr/local/lib/erlang/lib" solved this.
 
 
 
-Note On Compiling and Starting
-=========================
+h1. Note On Compiling and Starting
 
 To compile, just run: make
 
