@@ -13,6 +13,7 @@ h3. Getting Started
 h3. Get Involved
 
 * "Join the Nitrogen Google Group":http://groups.google.com/group/nitrogenweb
+* "Ask and answer questions at Stack Overflow":http://stackoverflow.com/questions/tagged/nitrogen
 
 h3. Learn More
 
