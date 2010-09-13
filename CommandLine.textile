@@ -6,3 +6,6 @@ Currently there are only 2 commands in the nitrogen script.
 * <code>nitrogen page /web/blog/post</code> should be run inside the root of a nitrogen project and create a new module at *src/pages/web_blog_post.erl*
 
 More commands are planned. Stay tuned.
+
+Note: in OS X, recent versions of erlang do not support switch <code>-smp enable</code> (in the start of nitrogen command line tool). However, replacing
+it with <code>-smp auto</code> it works just fine.
