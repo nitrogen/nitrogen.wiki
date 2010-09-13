@@ -15,6 +15,7 @@ h3. Documentation
 h2. Reference
 
 h3. Elements
+
 * *HTML* - [[br|element_br]], [[h1|element_h1]], [[h2|element_h2]], [[h3|element_h3]], [[h4|element_h4]], [[hr|element_hr]], [[image|element_image]], [[label|element_label]], [[link|element_link]], [[literal|element_literal]], [[p|element_p]], [[span|element_span]], [[value|element_value]]
 * *Tables* - [[table|element_table]], [[tablerow|element_tablerow]], [[tablecell|element_tablecell]], [[tableheader|element_tableheader]], [[singlerow|element_singlerow]]
 * *Forms* - [[button|element_button]], [[checkbox|element_checkbox]], [[dropdown|element_dropdown]], [[hidden|element_hidden]], [[password|element_password]], [[textarea|element_textarea]], [[textbox|element_textbox]], [[inplace_textbox|element_inplace_textbox]], [[wizard|element_wizard]]
@@ -22,6 +23,7 @@ h3. Elements
 * *Other* - [[file|element_file]], [[flash|element_flash]], [[google_chart|element_google_chart]]
 
 h3. Actions
+
 * [[buttonize|action_buttonize]]
 * [[confirm|action_confirm]]
 * [[disable_selection|action_disable_selection]]
@@ -31,6 +33,7 @@ h3. Actions
 * [[validate|action_validate]]
 
 h3. Validation
+
 * [[is_required|validate_is_required]]
 * [[is_email|validate_is_email]]
 * [[is_integer|validate_is_integer]]
