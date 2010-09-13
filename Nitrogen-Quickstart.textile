@@ -7,6 +7,6 @@ cd Nitrogen/QuickstartInets
 
 This will compile both Nitrogen and the quickstart modules, start an Erlang shell, and start Nitrogen running on top of the built in inets:httpd http server.
 
-Then, open your browser to [[http://localhost:8000/web/index|http://localhost:8000/web/index]].
+Then, open your browser to http://localhost:8000/web/index:http://localhost:8000/web/index.
 
 Edit code in Nitrogen/QuickstartInets/src and reload it by typing <code>sync:local()</code> in the Erlang shell.
