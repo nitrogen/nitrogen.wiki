@@ -14,7 +14,7 @@ h3. 2. Download Nitrogen and build Nitrogen
 
 h3. 3. Make a new Mochiweb Application.
 
-* Under MOCHIWEB_ROOT, run: <code>./scripts/new_mochiweb.sh nitrogen_demo ..</code>
+* Under MOCHIWEB_ROOT, run: <code>chmod +x scripts/new_mochiweb.erl; ./scripts/new_mochiweb.erl nitrogen_demo ..</code>
 
 h3. 4. Copy the Nitrogen Web Files
 
