@@ -53,7 +53,7 @@ Edit ../nitrogen_demo/start.sh and start-dev.sh to include the  following paths:
 h3. 7. Update your main Mochiweb loop.
 
 * Edit ../nitrogen_demo/src/nitrogen_demo_web.erl, and in loop/2:
-* Add wf:init() as the first line in the function.  
+* Add a call to <code>wf:init()</code> as the first line in the function.  
 * Look for the two <code>case Path of</code> statements. 
 * Add a clause to each one saying: <code>"web/" ++ _ -> wf_mochiweb:loop(Req);</code>
 
