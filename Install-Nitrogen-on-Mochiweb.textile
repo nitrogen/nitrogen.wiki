@@ -1,6 +1,6 @@
 *DEPRECATED*
 
-Now you create a new application using the `nitrogen` command and change 'inets' to 'nitrogen' in the ebin/myweb.app file.
+Now you create a new application using the `nitrogen` command and change 'inets' to 'mochiweb' in the ebin/myweb.app file.
 
 For more follow the "Installing Nitrogen":http://wiki.github.com/rklophaus/nitrogen/installing-nitrogen instructions
 
