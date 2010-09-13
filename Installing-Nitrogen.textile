@@ -31,7 +31,7 @@ Of course change the path to the location you wish to use. Install other
 modules, such as mochiweb, yaws, erl-mysql and any other you may need, in a 
 subfolder of $ERL_LIBS as well.
 
-For various reasons, I couldn't set ERL_LIBS, and when compiling I saw the following error:
+For various reasons, I couldn't set $ERL_LIBS, and when compiling I saw the following error:
 
 $: make
     Recompile: ./src/pages/web_index
