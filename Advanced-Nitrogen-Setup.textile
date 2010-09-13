@@ -1,7 +1,7 @@
 h3. 1. Create your ERL_LIBS directory
 
 * Create a directory to hold your Erlang Libraries. On Mac OS X this could be *"/Library/Erlang/libs"*.
-* Edit you *<code>~/.bash_profile</code>* or *<code>~/.profile</code>* file and insert the line <code>export ERL_LIBS=/Library/Erlang/libs</code>
+* Edit your *<code>~/.profile</code>* or *<code>~/.bash_profile</code>* file and insert the line <code>export ERL_LIBS=/Library/Erlang/libs</code>
 * Run *<code>source ~/.profile</code>* or *<code>source ~/.bash_profile</code>* to update your environment (or simply Log out of your terminal window and log back in again). 
 
 h3. 2. Download and build Nitrogen
