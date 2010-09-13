@@ -7,5 +7,5 @@ Currently there are only 2 commands in the nitrogen script.
 
 More commands are planned. Stay tuned.
 
-Note: in OS X, recent versions of erlang do not support switch <code>-smp enable</code> (in the start of nitrogen command line tool). However, replacing
+**Note**: in OS X, recent versions of erlang do not support switch <code>-smp enable</code> (in the start of nitrogen command line tool). However, replacing
 it with <code>-smp auto</code> it works just fine.
