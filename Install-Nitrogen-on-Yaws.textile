@@ -1,3 +1,11 @@
+*DEPRECATED*
+
+Now you create a new application using the `nitrogen` command and change 'inets' to 'yaws' in the ebin/myweb.app file.
+
+For more follow the "Installing Nitrogen":http://wiki.github.com/rklophaus/nitrogen/installing-nitrogen instructions
+
+----
+
 Nitrogen hooks into Yaws through an appmod.
 
 h3. 1. Download and build Yaws. 
