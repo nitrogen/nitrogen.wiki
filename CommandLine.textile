@@ -1,0 +1,9 @@
+First of all follow [[Installing Nitrogen]] instructions to make sure you have the `nitrogen` utility.
+
+Currently there are only 2 commands in the nitrogen script.
+
+`nitrogen create somename` will create a subdirectory with a ready nitrogen project called *somename*.
+
+`nitrogen page /web/blog/post` should be run inside the root of a nitrogen project and create a new module at *src/pages/web_blog_post.erl*
+
+More commands are planned. Stay tuned.
