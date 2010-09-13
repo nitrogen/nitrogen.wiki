@@ -1,0 +1,4 @@
+* A Nitrogen *application* is made up by one or more *pages*. 
+* Each page contains *elements*, which are rendered into HTML by Nitrogen.
+* One or more *actions* can be *wired* to each *element*, causing things to happen on the page.
+* Some of the *actions* can be *events* that postback to the server, allowing for server side processing.
