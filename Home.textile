@@ -4,7 +4,7 @@
 
 Nitrogen is an event-driven, Ajax enabled web framework for Erlang.
 
-[[Installing Nitrogen]]Installing Nitrogen
+[[InstallingNitrogen]]
 [[Basic Page Structure]]
 [[Creating Elements]]
 [[The Element Tree]]
