@@ -4,7 +4,7 @@ In the template, use:
 In the module, bind a value to Data by doing the following:
 
 <pre><code>main() ->
-    #template{file = "somefile.html", binding = [
+    #template{file = "somefile.html", bindings = [
         {'Data', SomeData} % One or more bindings here
     ]}.
 
