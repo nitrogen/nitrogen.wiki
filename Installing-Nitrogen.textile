@@ -21,7 +21,7 @@ h1. Installation Steps
 h1. Note On $ERL_LIBS
 
 If you do not have the $ERL_LIBS environment variable add the following line 
-to ~/.profile or ~/.bash_profile depending on your computer setup:
+to ~/.profile or ~/.bash_profile or ~/.zshrc depending on your choice of shell and computer setup:
 
     export ERL_LIBS=/opt/erlang-libs/
 
