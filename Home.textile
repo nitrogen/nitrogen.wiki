@@ -6,6 +6,7 @@ h3. Getting Started
 
 * [[Installing Nitrogen]]
 * [[Nitrogen Quickstart on Inets|Nitrogen Quickstart]]
+* [[Using the 'nitrogen' Command Line Utility|CommandLine]]
 
 
 h3. Get Involved
