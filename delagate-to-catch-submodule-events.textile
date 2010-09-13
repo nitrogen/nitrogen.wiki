@@ -1,0 +1,30 @@
+if you use a template which call a module (i will refer this as submodule), rather than the page itself 
+(see example below) and you try to use events on the submodule, the 
+events will go to the page:event function. if you want to handle the 
+events in the submodule you should delegate the event to the module. 
+for example: 
+
+i have a template which call the page module (normal usage), and 
+another module which i use on all my pages: 
+<pre>
+<div> 
+  [[[page:body()]]] 
+  [[[another_module:render()]]] 
+</div> 
+</pre>
+and the another_module have a button in it, which i want to work on 
+all the pages that use it. 
+so if i just add on another_module:render/0 the button: 
+<pre>
+#button{id=btn, text="Do Domthing", postback=do_something} 
+</pre>
+the callback to the event function will be done by nitrogen on the 
+master web page module ('page') and not on the another_module:event 
+function. 
+if you want to set it to be sent to the another_module, use: 
+<pre>
+#button{id=btn, text="Do Domthing", postback=do_something} 
+... 
+wf:wire(btn, #event{type=click, delegate=?MODULE, postback= 
+do_something}), 
+</pre>
