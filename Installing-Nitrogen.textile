@@ -30,3 +30,13 @@ to ~/.profile or ~/.bash_profile depending on your computer setup:
 Of course change the path to the location you wish to use. Install other 
 modules, such as mochiweb, yaws, erl-mysql and any other you may need, in a 
 subfolder of $ERL_LIBS as well.
+
+
+Note On Compiling and Starting
+=========================
+
+To compile, just run: make
+
+To change the default port from 8000 to (e.g) 8001; add the following to the erl argument line, in your start.sh script:
+
+  -myfirstweb port 8001 \
