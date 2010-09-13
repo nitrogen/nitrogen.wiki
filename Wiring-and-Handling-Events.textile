@@ -1,0 +1,66 @@
+A Nitrogen event is a special kind of action that is triggered when the user clicks, mouses over, or otherwise interacts with the page. 
+
+Nitrogen events are most commonly used to execute a "postback". A postback calls the <code>event/1</code> function on your page module, giving you the opportunity to run some logic and update the page using Ajax.
+
+For example, the following code issues a postback when the text is clicked:
+<code>#span { text="Posts back when clicked.", actions=#event { type=click, postback=got_click }}</code>
+
+Nitrogen events can also be used to conditionally run Javascript on the browser. For example, the following code shows a Javascript alert when the text is clicked:
+<code>#span { text="Posts back when clicked.", actions=#event { type=click, actions=#alert { text="Click!" }}}</code>
+
+You can use both style of events at the same time. For instance, you may want to have a postback event that saves a user's work while at the same time displaying a Javascript alert indicating that the work has been automatically saved.
+
+
+h2. Postback Events
+
+h3. How Do Postback Events Work?
+
+When the user performs some action that triggers an event, a Javascript function bundles up the state of the page and then fires an Ajax postback to your server which is handled by Nitrogen.
+
+Nitrogen examines the parameters of the postback, figures out which page and element caused the request, and then calls the <code>event/1</code> function in the calling page's module.
+
+In the <code>event/1</code> function you do anything you want, including update the page with Ajax. Because this could cause the page structure to change, only one Nitrogen postback event is allowed at a time. Events are queued until they are allowed to run.
+
+Without this, if two events were to update the page at once there would be unpredictable results.
+
+
+h3. The Flexibility of the Event Tag
+
+The event tag is the Erlang term that is passed to the <code>event/1</code> function when a postback is executed. You can specify any valid Erlang term in this tag, the only tradeoff is that bigger tags mean bigger page sizes.
+
+Use pattern matching in your <code>event/1</code> function to catch the incoming tag.
+
+For example:
+<code>#span { id=mySpan, text="Click here.", actions=#event { type=click, postback={got_click, mySpan, [1, two, "three"]} }}</code>
+
+
+h3. Some Shortcuts
+
+90% of the time, when you add a postback event to a <code>#textbox</code> or <code>#link</code>, you will simply want to element to post back when clicked. Because this is such a standard operation, these elements support a shortcut. 
+
+Simply set the <code>postback</code> property of the textbox or link. When the textbox or link is clicked, it will automatically issue a postback using the value of the <code>postback</code> attribute as the postback tag.
+
+For example:
+<code>#textbox { text="Click Me", postback=got_click }</code>
+
+
+
+h2. Non-Postback Events
+
+As stated above, not all <code>#event</code> actions necessarily have to post back. <code>#event</code> actions can contain other actions that are executed when the event is fired.
+
+For example, this code will cause the text to fade out when clicked:
+<code>#span { text="Disappears when clicked.", actions=#event { type=click, actions=#effect_fade{} } }</code>
+
+By nesting <code>#event</code> tags, you can get some complicated behavior, such as showing a Javascript confirmation when an element is clicked, and then posting back only when the user clicks OK.
+
+
+h2. Properties of the #event Action
+
+* *type* - Any valid Javascript event, including click, mouseover, mouseout, mousedown, mouseup, focus, blur, etc.
+* *postback* - The tag that will be passed to the <code>event/1</code> function when this event is triggered.
+* *actions* - Actions that will be run when this event is triggered.
+* *delegate* - The module that will receive the call to <code>event/1</code>. This defaults to the current page.
+* *trigger* - The element that will trigger this event.
+* *target* - The element that will be modified by Javascript in this event.
+* *show_if* - Only wires the event if set to <code>true</code>.
