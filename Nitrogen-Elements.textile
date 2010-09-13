@@ -29,7 +29,7 @@ Body = #body { body=[
 	#panel { body=[
 		#label { text="This is a label." },
 		#label { id=label1, text="This is another label with a name." },
-		#button { id=button1, class=mybutton }, text="Push Me"
+		#button { id=button1, class=mybutton, text="Push Me" }
 	]}
 ]}
 </code></pre>
