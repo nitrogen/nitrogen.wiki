@@ -13,7 +13,7 @@ h3. 2. Download and build Nitrogen
 
 h3. 3. Set up a project
 
-* Copy *$ERL_LIBS/nitrogen-trunk/QuickstartInets* to a new location in your home directory and change to that directory in your terminal.
+* Copy *$ERL_LIBS/nitrogen-trunk/Quickstart* to a new location in your home directory and change to that directory in your terminal.
 * Open up quickstart.sh and remove <code>ln -s ../../$NITROGEN_SRC/www content/wwwroot/nitrogen</code>
 * In your project root type in <code>ln -s $ERL_LIBS/nitrogen-trunk/www content/wwwroot/nitrogen</code>
 * Open up *src/web_index.erl* & *src/web_test.erl* and replace <code>-include("wf.inc").</code> with <code>-include_lib ("nitrogen/include/wf.inc").</code>
