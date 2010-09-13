@@ -1,8 +1,12 @@
 Nitrogen is an event-driven, Ajax enabled web framework for Erlang.
 
-h3. Documentation
+h3. Getting Started
 
-* [[Installing Nitrogen|Installation]]
+* [[Installing Nitrogen on Yaws|InstallOnYaws]]
+* [[Installing Nitrogen on Mochiweb|InstallOnMochiweb]]
+
+h3. Learn More
+
 * [[Basic Page Structure|PageStructure]]
 * [[Creating Elements|Elements]]
 * [[Wiring Events|Events]]
@@ -11,31 +15,6 @@ h3. Documentation
 * [[Adding Validation|Valiation]]
 * [[GET and POST Arguments|GetAndPostArguments]]
 * [[Users and Roles|UsersAndRoles]]
-
-h2. Reference
-
-h3. Elements
-
-* *HTML* - [[br|element_br]], [[h1|element_h1]], [[h2|element_h2]], [[h3|element_h3]], [[h4|element_h4]], [[hr|element_hr]], [[image|element_image]], [[label|element_label]], [[link|element_link]], [[literal|element_literal]], [[p|element_p]], [[span|element_span]], [[value|element_value]]
-* *Tables* - [[table|element_table]], [[tablerow|element_tablerow]], [[tablecell|element_tablecell]], [[tableheader|element_tableheader]], [[singlerow|element_singlerow]]
-* *Forms* - [[button|element_button]], [[checkbox|element_checkbox]], [[dropdown|element_dropdown]], [[hidden|element_hidden]], [[password|element_password]], [[textarea|element_textarea]], [[textbox|element_textbox]], [[inplace_textbox|element_inplace_textbox]], [[wizard|element_wizard]]
-* *Layout* - [[body|element_body]], [[lightbox|element_lightbox]], [[panel|element_panel]], [[rounded_panel|element_rounded_panel]], [[template|element_template]]
-* *Other* - [[file|element_file]], [[flash|element_flash]], [[google_chart|element_google_chart]]
-
-h3. Actions
-
-* [[buttonize|action_buttonize]]
-* [[confirm|action_confirm]]
-* [[disable_selection|action_disable_selection]]
-* *Scriptaculous* - [[effect_appear|action_effect_appear]], [[effect_blinddown|action_effect_blinddown]], [[effect_blindup|action_effect_blindup]], [[effect_fade|action_effect_fade]], [[effect_hide|action_effect_hide]], [[effect_highlight|action_effect_highlight]], [[effect_pulsate|action_effect_pulsate]], [[effect_show|action_effect_show]], [[effect_toggle|action_effect_toggle]]
-* [[event|action_event]]
-* [[script|action_script]]
-* [[validate|action_validate]]
-
-h3. Validation
-
-* [[is_required|validate_is_required]]
-* [[is_email|validate_is_email]]
 * [[is_integer|validate_is_integer]]
 * [[min_length|validate_min_length]]
 * [[confirm_password|validate_confirm_password]]
