@@ -21,7 +21,7 @@ When the user performs some action that triggers an event, a Javascript function
 
 Nitrogen examines the parameters of the postback, figures out which page and element caused the request, and then calls the <code>event/1</code> function in the calling page's module.
 
-In the <code>event/1</code> function you do anything you want, including update the page with Ajax. Because this could cause the page structure to change, only one Nitrogen postback event is allowed at a time. Events are queued until they are allowed to run.
+In the <code>event/1</code> function you can execute whatever logic you want and update the HTML via Ajax. Because this could cause the page structure to change, only one Nitrogen postback event is allowed at a time. Events are queued and run sequentially.
 
 Without this, if two events were to update the page at once there would be unpredictable results.
 
