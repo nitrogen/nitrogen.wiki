@@ -1,3 +1,5 @@
+Nitrogen hooks into Mochiweb through your application's <code>loop(Req, DocRoot)</code> function.
+
 h3. 1. Download and build Mochiweb.
 
 * "Download Mochiweb":http://code.google.com/p/mochiweb/source/checkout to a directory called MOCHIWEB_ROOT.
