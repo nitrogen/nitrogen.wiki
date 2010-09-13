@@ -1,2 +1,2 @@
 Outdated page and will be removed.
-Please refer to: [[http://wiki.github.com/rklophaus/nitrogen/installing-nitrogen]]
+Please refer to: [[Installing Nitrogen]]
