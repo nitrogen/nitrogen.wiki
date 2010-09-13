@@ -6,8 +6,7 @@ h3. Getting Started
 
 * [[Installing Nitrogen]]
 * [[Nitrogen Quickstart on Inets|Nitrogen Quickstart]]
-* [[Install Nitrogen on Yaws|Install Nitrogen on Yaws]]  
-* [[Install Nitrogen on Mochiweb|Install Nitrogen on Mochiweb]]
+
 
 h3. Get Involved
 
