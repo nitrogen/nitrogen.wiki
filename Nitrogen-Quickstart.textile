@@ -16,4 +16,4 @@ This will:
 
 Then, open your browser to "http://localhost:8000/web/index":http://localhost:8000/web/index.
 
-Edit code in Nitrogen/QuickstartInets/src and reload it by typing <code>sync:local()</code> in the Erlang shell.
+Edit code in Nitrogen/QuickstartInets/src and reload it by typing <code>sync:make()</code> in the Erlang shell.
