@@ -9,7 +9,7 @@ h3. Learn More
 
 * [[Glossary of Terms|Glossary of Terms]]
 * [[Anatomy of a Nitrogen Page|Anatomy of a Nitrogen Page]]
-* [[Creating Elements|Elements]]
+* [[Nitrogen Elements|Nitrogen Elements]]
 * [[Wiring Events|Events]]
 * [[Data Binding|DataBinding]]
 * [[Updating The Page With Ajax|AjaxUpdates]]
