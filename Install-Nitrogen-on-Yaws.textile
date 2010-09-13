@@ -21,10 +21,14 @@ h3. 3. Copy the Nitrogen Web Files
 
 Nitrogen needs the files under NITROGEN_ROOT/www to run. Copy these files to a nitrogen directory under your Yaws docroot:
 
-code. mkdir DOCROOT/nitrogen
-code. cp NITROGEN_ROOT/www/* DOCROOT/nitrogen 
+<code>
+mkdir DOCROOT/nitrogen
+cp NITROGEN_ROOT/www/* DOCROOT/nitrogen 
+</code>
 - or -
-code. ln -s NITROGEN_ROOT/www DOCROOT/nitrogen
+<code>
+ln -s NITROGEN_ROOT/www DOCROOT/nitrogen
+</code>
 
 The goal is to have these files served under http://localhost:8000/nitrogen
 
