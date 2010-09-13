@@ -3,9 +3,11 @@ A Nitrogen event is a special kind of action that is triggered when the user cli
 Nitrogen events are most commonly used to execute a "postback". A postback calls the <code>event/1</code> function on your page module, giving you the opportunity to run some logic and update the page using Ajax.
 
 For example, the following code issues a postback when the text is clicked:
+
 <code>#span { text="Posts back when clicked.", actions=#event { type=click, postback=got_click }}</code>
 
 Nitrogen events can also be used to conditionally run Javascript on the browser. For example, the following code shows a Javascript alert when the text is clicked:
+
 <code>#span { text="Posts back when clicked.", actions=#event { type=click, actions=#alert { text="Click!" }}}</code>
 
 You can use both style of events at the same time. For instance, you may want to have a postback event that saves a user's work while at the same time displaying a Javascript alert indicating that the work has been automatically saved.
@@ -31,6 +33,7 @@ The event tag is the Erlang term that is passed to the <code>event/1</code> func
 Use pattern matching in your <code>event/1</code> function to catch the incoming tag.
 
 For example:
+
 <code>#span { id=mySpan, text="Click here.", actions=#event { type=click, postback={got_click, mySpan, [1, two, "three"]} }}</code>
 
 
@@ -41,6 +44,7 @@ h3. Some Shortcuts
 Simply set the <code>postback</code> property of the textbox or link. When the textbox or link is clicked, it will automatically issue a postback using the value of the <code>postback</code> attribute as the postback tag.
 
 For example:
+
 <code>#textbox { text="Click Me", postback=got_click }</code>
 
 
@@ -50,6 +54,7 @@ h2. Non-Postback Events
 As stated above, not all <code>#event</code> actions necessarily have to post back. <code>#event</code> actions can contain other actions that are executed when the event is fired.
 
 For example, this code will cause the text to fade out when clicked:
+
 <code>#span { text="Disappears when clicked.", actions=#event { type=click, actions=#effect_fade{} } }</code>
 
 By nesting <code>#event</code> tags, you can get some complicated behavior, such as showing a Javascript confirmation when an element is clicked, and then posting back only when the user clicks OK.
