@@ -2,10 +2,8 @@ For example code and a quick playground area you can check out the Quickstart ex
 
 Download the Nitrogen code, then:
 
-<pre><code>
-cd Nitrogen/Quickstart
+pre. cd Nitrogen/Quickstart
 ./quickstart.sh
-</code></pre>
 
 This will:
 
