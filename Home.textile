@@ -1,1 +1,5 @@
-h2. Hello
+Nitrogen is an event-driven, Ajax enabled web framework for Erlang.
+
+[[Basic Page Structure]]
+Elements
+* [[HTML]] - [br], [hr], [image], [label], [link], [literal], [p], [span], [value]
