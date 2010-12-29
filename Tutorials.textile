@@ -3,4 +3,4 @@ Here are some online tutorials.  ^(We should propably organize this to categorie
 * "Working With Users in Nitrogen and Mnesia":http://kungfooguru.wordpress.com/2009/01/07/working-with-users-in-nitrogen-and-mnesia/
 * "Creating Custom Nitrogen Elements":http://jeremy.marzhillstudios.com/index.php/site-news/creating-custom-nitrogen-elements/
 * "Advanced Nitrogen Elements":http://jeremy.marzhillstudios.com/index.php/site-news/advanced-nitrogen-elements/
-* "5 Minute Blog Using Nitrogen and CouchDB":http://medevyoujane.com/blog/2008/12/12/5-minute-blog-using-nitrogen-and-couchdb.html/ (note: check comments section for errata)
+* "5 Minute Blog Using Nitrogen and CouchDB":http://medevyoujane.com/blog/2008/12/12/5-minute-blog-using-nitrogen-and-couchdb.html/ (note: outdated. Will *not* work with Nitrogen 2+)
