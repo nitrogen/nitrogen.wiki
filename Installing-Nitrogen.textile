@@ -1,45 +1,15 @@
-h1. Installation Steps
+h1. Installing Nitrogen 2.x
 
-1. Copy or check-out Nitrogen into a subfolder called nitrogen-master of 
-   $ERL_LIBS. So if $ERL_LIBS is /opt/erlang-libs/ then copy to 
-   /opt/erlang-libs/nitrogen-master. 
+1. Make sure you have Erlang installed 
+* With Ubuntu and other Debian installations, make sure you have all the little extra erlang packages installed.  That can be a hassle, and I recommend installing from the Erlang Source found at erlang.org
 
-2. Change to $ERL_LIBS/nitrogen-master and run 'make' to build Nitrogen.
+1. Clone the Nitrogen repository
+<pre><code>git clone https://github.com/nitrogen/nitrogen.git</code></pre>
 
-3. Create a symlink to the nitrogen script to a bin directory in your path:
+2. cd into the Nitrogen directory and make it with your desired backend webserver:
+<pre><code>make rel_mochiweb</code></pre>
+You can do rel_inets, rel_yaws, rel_webmachine, or rel_mochiweb
 
-   sudo ln -s $ERL_LIBS/nitrogen-master/apps/nitrogen/support/nitrogen /usr/local/bin/nitrogen
+You now have a working stand-alone installation of nitrogen found in ./rel/nitrogen
 
-4. Start a new project in a folder of your choosing with the command:
-
-    nitrogen create myfirstweb
-
-5. Visit http://nitrogenproject.com/ for documentation and help.
-
-
-h1. Note On $ERL_LIBS
-
-If you do not have the $ERL_LIBS environment variable add the following line 
-to ~/.profile or ~/.bash_profile or ~/.zshrc depending on your choice of shell and computer setup:
-
-    export ERL_LIBS=/opt/erlang-libs/
-
-Of course change the path to the location you wish to use. Install other 
-modules, such as mochiweb, yaws, erl-mysql and any other you may need, in a 
-subfolder of $ERL_LIBS as well.
-
-For various reasons, I couldn't set $ERL_LIBS, and when compiling I saw the following error:
-
-./src/pages/web_index.erl:2: can't find include lib "nitrogen/include/wf.inc"
-
-Copying the compiled nitrogen lib into "/usr/local/lib/erlang/lib" solved this.
-
-
-
-h1. Note On Compiling and Starting
-
-To compile, just run: make
-
-To change the default port from 8000 to (e.g) 8001; add the following to the erl argument line, in your start.sh script:
-
-  -myfirstweb port 8001 \
+For more detailed instructions, please see "NitrogenProject.com":http://nitrogenproject.com/doc/index.html
