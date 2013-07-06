@@ -7,6 +7,8 @@ h3. Getting Started
 * [[Installing Nitrogen]]
 * [[Using the 'nitrogen' Command Line Utility|CommandLine]]
 * [[Online Tutorials|Tutorials]]
+* "Official Documentation":http://nitrogenproject.com/doc/index.html
+* "Online Demos of Nitrogen Functionality":http://nitrogenproject.com/demos
 
 
 h3. Get Involved
