@@ -4,10 +4,15 @@ h1. Installing Nitrogen 2.x
 * With Ubuntu and other Debian installations, make sure you have all the little extra erlang packages installed.  That can be a hassle, and I recommend installing from the Erlang Source found at erlang.org
 
 1. Clone the Nitrogen repository
-<pre><code>git clone https://github.com/nitrogen/nitrogen.git</code></pre>
+```bash
+git clone https://github.com/nitrogen/nitrogen.git
+```
 
 2. cd into the Nitrogen directory and make it with your desired backend webserver:
-`make rel_cowboy`
+```bash
+make rel_cowboy
+```
+
 You can do `make rel_inets`, `make rel_cowboy`, `make rel_yaws`, `make rel_webmachine`, or `make rel_mochiweb`
 
 Similarly, you can create a [Slim Release](http://sigma-star.com/blog/post/nitrogen-slim-release) (a release that doesn't include the full Erlang Run Time System) by using:
