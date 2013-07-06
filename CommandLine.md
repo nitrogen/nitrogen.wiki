@@ -2,7 +2,7 @@ First of all follow [[Installing Nitrogen]] instructions to make sure you have t
 
 Currently there are 2 utilities for using Nitrogen's command line tools
 
-** `bin/nitrogen`
+## `bin/nitrogen`
 The launcher script, which can be used for starting your Nitrogen application.
 
   + `bin/nitrogen console` - Launch Nitrogen and start connected to the Erlang Shell
@@ -11,7 +11,7 @@ The launcher script, which can be used for starting your Nitrogen application.
   + `bin/nitrogen restart` - Restart the Nitrogen daemon
   + `bin/nitrogen stop` - Stop the Nitrogen daemon
 
-** `bin/dev`
+## `bin/dev`
 
 Helper utility for creating pages/elements/actions, and dealing with compilation
 
@@ -20,7 +20,7 @@ Helper utility for creating pages/elements/actions, and dealing with compilation
   + `bin/dev action some_action` should be run inside the root of a nitrogen project and create a new module at `site/src/actions/action_some_action.erl`
   + `bin/dev compile` will start the `sync` application for automatic recompiling
 
-** Helper Script so you don't have to type `bin/` each time
+## Helper Script so you don't have to type `bin/` each time
 
 There is a helper script included with Nitrogen that will install itself into bin, allowing you to call Nitrogen commands from anywhere withing a Nitrogen installation.
 
