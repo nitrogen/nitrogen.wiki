@@ -8,7 +8,11 @@ h1. Installing Nitrogen 2.x
 
 2. cd into the Nitrogen directory and make it with your desired backend webserver:
 <pre><code>make rel_mochiweb</code></pre>
-You can do rel_inets, rel_yaws, rel_webmachine, or rel_mochiweb
+You can do rel_inets, rel_cowboy, rel_yaws, rel_webmachine, or rel_mochiweb
+
+Similarly, you can create a "Slim Release" by using:
+
+slim_inets, slim_cowboy, slim_yaws, slim_webmachine, or slim_mochiweb
 
 You now have a working stand-alone installation of nitrogen found in ./rel/nitrogen
 
