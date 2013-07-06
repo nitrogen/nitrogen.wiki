@@ -21,4 +21,4 @@ Similarly, you can create a [Slim Release](http://sigma-star.com/blog/post/nitro
 
 You now have a working stand-alone installation of nitrogen found in ./rel/nitrogen (or in the case of a slim release, an installation that requires Erlang installed on the machine).
 
-For more detailed instructions, please see "NitrogenProject.com":http://nitrogenproject.com/doc/index.html
+For more detailed instructions, please see [NitrogenProject.com](http://nitrogenproject.com/doc/index.html)
