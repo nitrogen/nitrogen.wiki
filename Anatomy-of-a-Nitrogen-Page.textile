@@ -1,3 +1,5 @@
+(Note, this help is outdated as of Nitrogen 2.x and is only applicable to Nitrogen 1.0 and below)
+
 A Nitrogen page in just an Erlang module that follows a certain naming convention and exposes certain functions.
 
 
