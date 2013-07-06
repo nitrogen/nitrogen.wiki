@@ -5,11 +5,11 @@ It can run on top of Cowboy, Yaws, Mochiweb, Webmachine, or Inets.
 h3. Getting Started
 
 * [[Installing Nitrogen]]
-* [[Using the 'nitrogen' Command Line Utility|CommandLine]]
+* [[Using the 'nitrogen' and 'dev' Command Line Utilities|CommandLine]]
 * [[Online Tutorials|Tutorials]]
 * "Official Documentation":http://nitrogenproject.com/doc/index.html
 * "Online Demos of Nitrogen Functionality":http://nitrogenproject.com/demos
-
+* [[List of Nitrogen Plugins|Plugins]]
 
 h3. Get Involved
 
