@@ -9,7 +9,7 @@ h3. Getting Started
 * [[Online Tutorials|Tutorials]]
 * "Official Documentation":http://nitrogenproject.com/doc/index.html
 * "Online Demos of Nitrogen Functionality":http://nitrogenproject.com/demos
-* [[List of Nitrogen Plugins|Plugins]]
+* [[List of Nitrogen Plugins|Nitrogen-Plugins]]
 
 h3. Get Involved
 
