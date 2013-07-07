@@ -1,7 +1,9 @@
 As of version 2.2.0, Nitrogen supports the use of a plugin system for plugin applications that have been included as rebar dependencies.
 
-The following is a list of known Plugins:
+The following is a list of known Plugins (feel free to add your own):
 
 * [sigma_search](https://github.com/choptastic/sigma_search) - Provides a `#sigma_search{}` element for a simple mechanism for a collapsible search block.
 * [sigma_form](https://github.com/choptastic/sigma_form) - Provide a `#sigma_form{}` element for simple quick form building.
 * [paginate](https://github.com/choptastic/paginate) - Provide `#paginate{}` element as a simple wrapper for providing a paginated list of contents (like listing users of a site, or whatnot) along with a search function.
+
+To create your own plugins, check out the [Sample Nitrogen Plugin](https://github.com/choptastic/sample_nitrogen_plugin)
