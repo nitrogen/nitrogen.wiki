@@ -5,5 +5,7 @@ The following is a list of known Plugins (feel free to add your own):
 * [sigma_search](https://github.com/choptastic/sigma_search) - Provides a `#sigma_search{}` element for a simple mechanism for a collapsible search block.
 * [sigma_form](https://github.com/choptastic/sigma_form) - Provide a `#sigma_form{}` element for simple quick form building.
 * [paginate](https://github.com/choptastic/paginate) - Provide `#paginate{}` element as a simple wrapper for providing a paginated list of contents (like listing users of a site, or whatnot) along with a search function.
+* [tinymce](http://github.com/choptastic/nitrogen_tinymce) - Provide a `#tinymce{}` WYSIWYG editor that servers as a textarea element.
+* [sigma_yesno](http://github.com/choptastic/sigma_yesno) - Provide a shortcut `#yesno{}` element for a `#dropdown{}` for boolean types.
 
 To create your own plugins, check out the [Sample Nitrogen Plugin](https://github.com/choptastic/sample_nitrogen_plugin)
