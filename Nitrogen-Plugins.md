@@ -8,5 +8,6 @@ The following is a list of known Plugins (feel free to add your own):
 * [paginate](https://github.com/choptastic/paginate) - Provide `#paginate{}` element as a simple wrapper for providing a paginated list of contents (like listing users of a site, or whatnot) along with a search function.
 * [tinymce](http://github.com/choptastic/nitrogen_tinymce) - Provide a `#tinymce{}` WYSIWYG editor that servers as a textarea element.
 * [sigma_yesno](http://github.com/choptastic/sigma_yesno) - Provide a shortcut `#yesno{}` element for a `#dropdown{}` for boolean types.
+* [time_selector](http://github.com/choptastic/element_time_selector) - A simple `#time_selector{}` element, built as an example of the upcoming book "Build it with Nitrogen".
 
 To create your own plugins, check out the [Sample Nitrogen Plugin](https://github.com/choptastic/sample_nitrogen_plugin)
