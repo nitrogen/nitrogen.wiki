@@ -10,5 +10,6 @@ The following is a list of known Plugins (feel free to add your own):
 * [sigma_yesno](http://github.com/choptastic/sigma_yesno) - Provide a shortcut `#yesno{}` element for a `#dropdown{}` for boolean types.
 * [time_selector](http://github.com/choptastic/element_time_selector) - A simple `#time_selector{}` element, built as an example of the upcoming book "Build it with Nitrogen".
 * [always_checkbox](https://github.com/choptastic/always_checkbox) - An alternative checkbox element that will always be submitted with postbacks even if not checked.
+* [validator_is_datetime](https://github.com/choptastic/validator_is_datetime) - A custom validator to make sure a value is a parseable date or time format (uses [qdate](https://github.com/choptastic/qdate) for parsing).
 
 To create your own plugins, check out the [Sample Nitrogen Plugin](https://github.com/choptastic/sample_nitrogen_plugin)
