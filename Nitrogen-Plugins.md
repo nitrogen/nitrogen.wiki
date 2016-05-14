@@ -13,5 +13,6 @@ The following is a list of known Plugins (feel free to add your own):
 * [validator_is_datetime](https://github.com/choptastic/validator_is_datetime) - A custom validator to make sure a value is a parseable date or time format (uses [qdate](https://github.com/choptastic/qdate) for parsing).
 * [nitrogen_togglebox](https://github.com/stuart-thackray/nitrogen_togglebox) - A toggle box element for nitrogen based on [Bootstrap Toggle](http://www.bootstraptoggle.com/)
 * [nitrogen_fa] (https://github.com/stuart-thackray/nitrogen_fa) - a quick means to add [Font Awesome](https://fortawesome.github.io/Font-Awesome/) into your nitrogen pages.
-
+* [Nitrogen User Page](https://github.com/stuart-thackray/nitrogen_user_map) - a means by which to visualize at least the location of page views and the browser family people used to view page. 
+ 
 To create your own plugins, check out the [Sample Nitrogen Plugin](https://github.com/choptastic/sample_nitrogen_plugin)
