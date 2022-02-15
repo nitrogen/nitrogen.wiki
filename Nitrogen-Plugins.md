@@ -12,7 +12,7 @@ The following is a list of known Plugins (feel free to add your own):
 * [always_checkbox](https://github.com/choptastic/always_checkbox) - An alternative checkbox element that will always be submitted with postbacks even if not checked.
 * [validator_is_datetime](https://github.com/choptastic/validator_is_datetime) - A custom validator to make sure a value is a parseable date or time format (uses [qdate](https://github.com/choptastic/qdate) for parsing).
 * [nitrogen_togglebox](https://github.com/stuart-thackray/nitrogen_togglebox) - A toggle box element for nitrogen based on [Bootstrap Toggle](http://www.bootstraptoggle.com/)
-* [nitrogen_fa] (https://github.com/stuart-thackray/nitrogen_fa) - a quick means to add [Font Awesome](https://fortawesome.github.io/Font-Awesome/) into your nitrogen pages.
+* [nitrogen_fa](https://github.com/stuart-thackray/nitrogen_fa) - a quick means to add [Font Awesome](https://fortawesome.github.io/Font-Awesome/) into your nitrogen pages.
 * [Nitrogen User Page](https://github.com/stuart-thackray/nitrogen_user_map) - visualise at least the location of page views, some of the user agents fields such as operating system; and see in a raw format the currently connected ports. 
  
 To create your own plugins, check out the [Sample Nitrogen Plugin](https://github.com/choptastic/sample_nitrogen_plugin)
